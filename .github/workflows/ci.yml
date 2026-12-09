@@ -11,9 +11,9 @@ on:
 
 jobs:
   build:
-    runs-on: unbunt-latest
+    runs-on: unbuntu-latest
     steps:
-      - name: Chackeout du code
+      - name: Checkout du code
         uses: actions/checkout@v4
       
       - name: Installer node.js
@@ -23,11 +23,11 @@ jobs:
           cache: 'npm'
       
       - name: Installer les dépendances
-        run: npm Install
+        run: npm install
       
       - name: Executer les test
         run: npm test
       
       - name: Afficher un message
-        run: echo "Pipeline Déclenché"
+        run: echo "Pipeline Executé"
       
